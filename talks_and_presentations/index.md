@@ -4,7 +4,28 @@ title: Talks
 ---
 {% include tabs.html %}
 
+# Publications
+
+
+-  ["Code of Justice: A Sector-Specific Quantitative Analysis of Regulatory Gaps in the U.S. Federal Courts for AI Governance"](https://zenodo.org/records/15579528), Zenodo, 2025. Co-author: Abhivardhan, Indian Society of AI and Law. Included in the Cambridge University Press Data & Policy proceedings.
+
+
+-  ["How to Gain Public Trust for AI in Government? We Need a Social License"](https://www.hertie-school.org/en/content/detail/content/how-to-gain-public-trust-for-ai-in-government-we-need-a-social-license), Centre for Digital Governance, Hertie School, Apr 2025.
+
+
+-  ["It's Only a 5-Minute Walk from Here: Comparing Respondent Travel Distance Perceptions in Social Surveys to Alternative Measures"](https://drive.google.com/file/d/1N0lzwpCi5U8gVlcNSAkqhGTCyxRA5LXC/view), Asia Pacific Journal of Evaluation, Feb 2023.
+
+
+-  ["RegTech for AI-enabled systems"](https://digital.nemko.com/insights/regtech-for-ai-enabled-systems), Nemko Digital insights, 2025.
+
+
+
+
 # Conference Presentations
+
+
+-  "Data for Policy 2025", (The Hague, Netherlands)  
+[Code of Justice: regulatory gaps in US federal courts for AI governance](https://dataforpolicy.org/data-for-policy-2025-europe/), [Paper](https://zenodo.org/records/15579528)
 
 
 -  "Interdisciplinary Perspectives on Human and Machine Creativity", Max Planck Institute for Human Development (Berlin, Germany)  
@@ -36,6 +57,10 @@ Talk on [AI ethics and responsible AI](https://docs.google.com/presentation/d/1U
 
 # Workshops
 
+-  "AI Governance Challenge", Hertie School and LSE (London, UK)  
+[Organiser, secured €3k from the CIVICA student engagement fund and ran the challenge](https://www.hertie-school.org/en/datasciencelab/news/detail/content/students-shaping-the-future-of-ai-governance)
+
+
 -  "DialoguePerspectives", Vienna Citizen Lab (Vienna, Austria)  
 [Participant-30 young european professionals developing policy recommendations on social-media regulation (OSNs)](https://www.linkedin.com/posts/shrutikakade14_digitaldemocracy-policyprototyping-twon-activity-7328340236747304960-pZvV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABSRwoYB6fqgqhqI_zXs69uoOnef-XWd2w4)
 
@@ -51,6 +76,9 @@ Talk on [AI ethics and responsible AI](https://docs.google.com/presentation/d/1U
 
 
 # Poster Presentations
+
+
+-  "Evaluating and Mitigating Bias in Toxic Language Detection Models for Social Media (AI) Governance" at IJCAI 2026, International Joint Conference on Artificial Intelligence, University of Bremen, Germany (Aug 2026), as co-author with Nima Thing and Armande Aboudrar-Méda, from Prof. Lynn Kaack's Deep Learning course at Hertie School.
 
 
 -  ["Unraveling the global tapestry of Military AI data practices"](https://drive.google.com/file/d/1pu-MWiTv2VXroQyb3A95cD9zz3nVtuFF/view) at the Global conference of AI, security and ethics, RAISE2025 UN headquarters, Geneva, Switzerland.

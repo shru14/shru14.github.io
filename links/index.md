@@ -11,6 +11,7 @@ title: Links
 - [Twitter](https://x.com/shruti_kakade_)
 - [Google Scholar](https://scholar.google.com/citations?hl=en&user=oaP6sxQAAAAJ)
 - [Substack](https://substack.com/@shru14stack/posts)
+- [projectaipulse.com](https://projectaipulse.com)
 
 # Contact me
 
