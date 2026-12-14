@@ -19,7 +19,7 @@ Led [Project STREE](https://ifmrlead.org/stree/) on women's empowerment for Indi
 
 
 -  Research Assistant, Imperial College London, Feb 2023 – Jun 2023  
-Analysed energy data for [Project POWBAL](https://powbal.rcs.ic.ac.uk/) on India's clean energy transition under Prof. Shefali Khanna.
+Analysed energy data for [Project POWBAL](https://www.powbalenergy.net/) on India's clean energy transition under Prof. Shefali Khanna. Named as a research assistant in the [Tata–Imperial POWBAL report](https://www.imperial.ac.uk/media/imperial-college/research-centres-and-groups/hitachi-decarbonisation/Tata_Powbal_Imperial-Report.pdf).
 
 
 -  Data Scientist (Applied ML), Intangles Labs (Pune), Mar 2019 – Mar 2021  
