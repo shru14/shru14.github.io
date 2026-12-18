@@ -22,7 +22,8 @@ I am a Computer engineer from the [Pune Institute of Computer Technology](https:
 </div>
 
 
-- [CV (Dec 2026)]({{ '/files/CV_Shruti_Kakade.pdf' | relative_url }})  
+- [Generic CV (2026)]({{ '/files/CV_Shruti_Kakade.pdf' | relative_url }})  
 - [Pulse Central (projectaipulse.com)](https://projectaipulse.com) - my AI news and regulation site  
-- [Me at Hertie school1](https://www.hertie-school.org/en/who-we-are/profile/person/kakade)  
-- [Me at Hertie school2](https://www.hertie-school.org/en/who-we-are/profile/person/kakade-828)  
+- Me at Hertie School:  
+  [Profile 1](https://www.hertie-school.org/en/who-we-are/profile/person/kakade)  
+  [Profile 2](https://www.hertie-school.org/en/who-we-are/profile/person/kakade-828)  
