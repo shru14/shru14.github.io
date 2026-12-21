@@ -107,17 +107,8 @@ Ran the statistics and probability module.
 # Certificates
 
 - [AI, Justice, and the Rule of Law](https://certify.sbs.ox.ac.uk/30554595-5b89-4f27-a60e-e452b63a01ab#acc.YI1a96Qj), Saïd Business School, University of Oxford, Oct 2026
-- Google Cybersecurity Certificate (in progress), WCS2 Women in Cybersecurity Scholarship, Fall 2025
 - [Building Trustworthy GenAI Systems: The GPAI Code of Practice and EU AI Act Compliance](https://www.virtualbadge.io/certificate-validator?credential=AAI-iXWztL7), appliedAI Institute for Europe, Jul 2025
-- [Digital Governance](https://www.coursera.org/account/accomplishments/verify/4IIDD1FE1HDD), Erasmus University Rotterdam, Jul 2025
 - Certificate in Digital Governance, Hertie School Centre for Digital Governance, Jul 2025
 - [AI Foundations for Business Professionals](https://www.coursera.org/account/accomplishments/specialization/RNLJXBTW6I1T), Saïd Business School, University of Oxford, Jun 2025
-- Fundamental Rights Research Colloquia on Algorithmic Fairness for Asylum Seekers and Refugees, Hertie School Centre for Fundamental Rights, Spring 2025
-- [AI Governance Certification: Security](https://drive.google.com/file/d/12ANA1n3DMSw3O7yx8onsJdVEjJQZ0tai/view), Mar 2025
 - [AI Auditing Certification](https://drive.google.com/file/d/12uGh8pDer1k5gGXND3cNi6_DkD6Wv5YM/view), BABL AI, Feb 2025
-- [Introduction to the EU AI Act](https://www.credly.com/badges/0a8a95c0-bee4-40d1-88bb-eb711dbd50ca/public_url) and [Introduction to Responsible AI](https://www.credly.com/badges/e421fcd8-0ba6-49e7-8c86-a3df9c6a8706/public_url), BABL AI
-- Fundamentals of Deep Learning, NVIDIA, Aug 2024
-- Red Teaming LLM Applications, DeepLearning.AI
-- Design Thinking and Communications, Indian School of Public Policy, Mar 2023
 - [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/9B2D7QSFEVEX), DeepLearning.AI, Jan 2018
-- [Machine Learning](https://www.coursera.org/account/accomplishments/verify/DD3EVMF6X598), Stanford University on Coursera, Dec 2017
