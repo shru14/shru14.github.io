@@ -62,15 +62,15 @@ Talk on [AI ethics and responsible AI](https://docs.google.com/presentation/d/1U
 
 
 -  "DialoguePerspectives", Vienna Citizen Lab (Vienna, Austria)  
-[Participant-30 young european professionals developing policy recommendations on social-media regulation (OSNs)](https://www.linkedin.com/posts/shrutikakade14_digitaldemocracy-policyprototyping-twon-activity-7328340236747304960-pZvV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABSRwoYB6fqgqhqI_zXs69uoOnef-XWd2w4)
+[Participant: 30 young European professionals developing policy recommendations on social-media regulation (OSNs)](https://www.linkedin.com/posts/shrutikakade14_digitaldemocracy-policyprototyping-twon-activity-7328340236747304960-pZvV?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABSRwoYB6fqgqhqI_zXs69uoOnef-XWd2w4)
 
 
 -  "Digital Government Workshop", TalTech (Tallinn, Estonia)  
 [Selected amongst 10 students along with students of Oxford Internet Institute to visit Estonian digital government led by Keegan McBride](https://www.linkedin.com/posts/shrutikakade14_an-estonian-recipe-for-digital-government-activity-7243163044548083712-rzIl?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABSRwoYB6fqgqhqI_zXs69uoOnef-XWd2w4)
 
 
--  "CIVICA summar school" (Bucharest, Romania)  
-[Got selected to attend summar school, presented a talk on Governing AI's Computational infrastruture, opportunities and challenges](https://drive.google.com/drive/folders/1YxAL40USGVUBIaW9Rlfh72kCzXgxPfzU)
+-  "CIVICA summer school" (Bucharest, Romania)  
+[Got selected to attend the summer school and presented a talk on "Governing AI's Computational Infrastructure: Opportunities and Challenges"](https://drive.google.com/drive/folders/1YxAL40USGVUBIaW9Rlfh72kCzXgxPfzU)
 
 
 
@@ -92,4 +92,4 @@ Talk on [AI ethics and responsible AI](https://docs.google.com/presentation/d/1U
 # Interview video
 
 
-- [Voice of the Young Vidped series 817 May 2025](https://www.youtube.com/watch?v=txhbkB58FS8)
+- [Voice of the Young Vidped series 817 May 2025](https://www.youtube.com/watch?v=txhbkB58FS8)
